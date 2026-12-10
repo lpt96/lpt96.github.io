@@ -19,7 +19,7 @@
     "logo": "Logos/euvalis_logo.png",
     "color": "#14b8a6",
     "status": "ios",
-    "link": "PASTE_APP_STORE_LINK_HERE",
+    "link": "https://apps.apple.com/gb/app/euvalis-ai-calorie-tracker/id6817921572",
     "linkLabel": "Open in App Store",
     "privacyLink": "Privacy%20Policies/Euvalis-Privacy-Policy.pdf"
   },
@@ -94,5 +94,17 @@
     "link": "",
     "linkLabel": "Open in App Store",
     "privacyLink": "Privacy%20Policies/Runabout-Privacy-Policy.pdf"
+  },
+  {
+    "title": "Mullion",
+    "subtitle": "Window management for your Mac",
+    "category": "macOS Apps",
+    "mark": "Mu",
+    "logo": "Logos/mullion_logo.png",
+    "color": "#2b5bd7",
+    "status": "macOS",
+    "link": "https://lpt-studio.co.uk/mullion",
+    "linkLabel": "Download from LPT Studio",
+    "privacyLink": "Privacy%20Policies/Mullion-Privacy-Policy.pdf"
   }
 ]
