@@ -82,5 +82,17 @@
     "link": "https://lpt-studio.co.uk/downloads.html",
     "linkLabel": "Download from LPT Studio",
     "privacyLink": "Privacy%20Policies/VolumePlus-Privacy-Policy.pdf"
+  },
+  {
+    "title": "Runabout",
+    "subtitle": "Fastest multi-stop route planner",
+    "category": "iOS Apps",
+    "mark": "Ru",
+    "logo": "Logos/runabout_logo.png",
+    "color": "#e5202e",
+    "status": "ios",
+    "link": "",
+    "linkLabel": "Open in App Store",
+    "privacyLink": "Privacy%20Policies/Runabout-Privacy-Policy.pdf"
   }
 ]
