@@ -24,18 +24,6 @@
     "privacyLink": "Privacy%20Policies/Flexle-Privacy-Policy.pdf"
   },
   {
-    "title": "Euvalis",
-    "subtitle": "AI-powered nutrition and meal planning",
-    "category": "iOS Apps",
-    "mark": "Eu",
-    "logo": "Logos/euvalis_logo.png",
-    "color": "#14b8a6",
-    "status": "ios",
-    "link": "https://apps.apple.com/gb/app/euvalis-ai-calorie-tracker/id6817921572",
-    "linkLabel": "Open in App Store",
-    "privacyLink": "Privacy%20Policies/Euvalis-Privacy-Policy.pdf"
-  },
-  {
     "title": "Fill Window for Video",
     "subtitle": "Expand videos to fill window",
     "category": "Safari Extensions",
