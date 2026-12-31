@@ -1,5 +1,17 @@
 [
   {
+    "title": "PassPad",
+    "subtitle": "Play retro games together and pass the pad",
+    "category": "iOS Games",
+    "mark": "Pp",
+    "logo": "Logos/passpad_logo.png",
+    "color": "#ff6a4a",
+    "status": "ios",
+    "link": "",
+    "linkLabel": "Coming soon to the App Store",
+    "privacyLink": "Privacy%20Policies/PassPad-Privacy-Policy.pdf"
+  },
+  {
     "title": "Flexle",
     "subtitle": "The flexible word game",
     "category": "iOS Games",
